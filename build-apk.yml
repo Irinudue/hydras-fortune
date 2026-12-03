@@ -1,0 +1,12 @@
+
+name: Hydra Fortune Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test successful
+        run: echo "Hydra's Fortune workflow is working!"
